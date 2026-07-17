@@ -1,0 +1,1387 @@
+/* ===================================
+   Campus Connect Dashboard CSS
+   =================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#f1f5f9;
+}
+
+.container{
+    display:flex;
+    min-height:100vh;
+}
+
+/* ==========================
+   Sidebar
+========================== */
+
+.sidebar{
+
+    width:260px;
+
+    background:#0f172a;
+
+    color:#fff;
+
+    position:fixed;
+
+    left:0;
+
+    top:0;
+
+    height:100vh;
+
+    padding:30px 20px;
+
+}
+
+.logo{
+
+    font-size:28px;
+
+    font-weight:700;
+
+    text-align:center;
+
+    margin-bottom:40px;
+
+    color:#38bdf8;
+
+}
+
+.sidebar ul{
+
+    list-style:none;
+
+}
+
+.sidebar ul li{
+
+    margin:15px 0;
+
+}
+
+.sidebar ul li a{
+
+    color:white;
+
+    text-decoration:none;
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+    padding:14px;
+
+    border-radius:10px;
+
+    transition:.3s;
+
+}
+
+.sidebar ul li a:hover{
+
+    background:#2563eb;
+
+}
+
+.sidebar ul li.active a{
+
+    background:#2563eb;
+
+}
+
+/* ==========================
+   Main Area
+========================== */
+
+.main{
+
+    margin-left:260px;
+
+    width:calc(100% - 260px);
+
+    padding:30px;
+
+}
+
+/* ==========================
+   Header
+========================== */
+
+header{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-bottom:40px;
+
+}
+
+header h2{
+
+    color:#0f172a;
+
+    font-size:30px;
+
+}
+
+.user{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+}
+
+.user img{
+
+    width:55px;
+
+    height:55px;
+
+    border-radius:50%;
+
+    border:3px solid #2563eb;
+
+}
+
+.header-right{
+
+display:flex;
+
+align-items:center;
+
+gap:20px;
+
+}
+
+#clock{
+
+font-size:14px;
+
+text-align:right;
+
+font-weight:500;
+
+color:#334155;
+
+}
+
+#logout{
+
+padding:10px 18px;
+
+border:none;
+
+background:#ef4444;
+
+color:white;
+
+border-radius:8px;
+
+cursor:pointer;
+
+transition:.3s;
+
+}
+
+#logout:hover{
+
+background:#dc2626;
+
+}
+
+/* ==========================
+   Dashboard Cards
+========================== */
+
+.cards{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+
+    gap:25px;
+
+}
+
+.card{
+
+    background:white;
+
+    padding:30px;
+
+    border-radius:18px;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+
+    transition:.3s;
+
+    cursor:pointer;
+
+}
+
+.card:hover{
+
+    transform:translateY(-10px);
+
+}
+
+.card h3{
+
+    color:#64748b;
+
+    margin-bottom:20px;
+
+}
+
+.card h1{
+
+    font-size:42px;
+
+    color:#2563eb;
+
+}
+
+/* Different Card Colors */
+
+.card:nth-child(1){
+
+    border-left:6px solid #2563eb;
+
+}
+
+.card:nth-child(2){
+
+    border-left:6px solid #10b981;
+
+}
+
+.card:nth-child(3){
+
+    border-left:6px solid #f59e0b;
+
+}
+
+.card:nth-child(4){
+
+    border-left:6px solid #ef4444;
+
+}
+
+/* ==========================
+   Recent Activity
+========================== */
+
+.recent{
+
+    margin-top:40px;
+
+}
+
+.recent h2{
+
+    color:#0f172a;
+
+    margin-bottom:20px;
+
+}
+
+.activity-card{
+
+    background:white;
+
+    padding:20px;
+
+    border-radius:15px;
+
+    margin-bottom:20px;
+
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+
+    border-left:5px solid #2563eb;
+
+    transition:.3s;
+
+}
+
+.activity-card:hover{
+
+    transform:translateX(10px);
+
+}
+
+.activity-card h3{
+
+    color:#2563eb;
+
+    margin-bottom:10px;
+
+}
+
+.activity-card p{
+
+    color:#64748b;
+
+    line-height:1.6;
+
+}
+
+.activity-card small{
+
+    color:gray;
+
+}
+
+/* ==========================
+   Quick Actions
+========================== */
+
+.quick-actions{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+
+    gap:20px;
+
+    margin-top:40px;
+
+}
+
+.action-card{
+
+    background:white;
+
+    border-radius:15px;
+
+    padding:25px;
+
+    text-align:center;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+
+}
+
+.action-card:hover{
+
+    background:#2563eb;
+
+    color:white;
+
+    transform:translateY(-8px);
+
+}
+
+.action-card i{
+
+    font-size:40px;
+
+    margin-bottom:15px;
+
+}
+
+/* ==========================
+   Announcement Box
+========================== */
+
+.announcement{
+
+    margin-top:40px;
+
+    background:linear-gradient(135deg,#2563eb,#06b6d4);
+
+    color:white;
+
+    padding:30px;
+
+    border-radius:18px;
+
+}
+
+.announcement h2{
+
+    margin-bottom:15px;
+
+}
+
+.announcement p{
+
+    line-height:1.8;
+
+}
+
+/* ==========================
+   Profile Widget
+========================== */
+
+.profile-widget{
+
+    margin-top:40px;
+
+    background:white;
+
+    border-radius:18px;
+
+    padding:30px;
+
+    display:flex;
+
+    align-items:center;
+
+    gap:20px;
+
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+
+}
+
+.profile-widget img{
+
+    width:90px;
+
+    height:90px;
+
+    border-radius:50%;
+
+    border:4px solid #2563eb;
+
+}
+
+.profile-widget h3{
+
+    margin-bottom:10px;
+
+    color:#0f172a;
+
+}
+
+.profile-widget p{
+
+    color:#64748b;
+
+}
+
+/* ==========================
+   Progress Bar
+========================== */
+
+.progress{
+
+    margin-top:20px;
+
+}
+
+.progress-bar{
+
+    width:100%;
+
+    height:12px;
+
+    background:#e2e8f0;
+
+    border-radius:50px;
+
+    overflow:hidden;
+
+}
+
+.progress-fill{
+
+    width:70%;
+
+    height:100%;
+
+    background:#2563eb;
+
+}
+
+/* ==========================
+   Custom Scrollbar
+========================== */
+
+::-webkit-scrollbar{
+
+    width:10px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:#e2e8f0;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:#2563eb;
+
+    border-radius:20px;
+
+}
+
+::-webkit-scrollbar-thumb:hover{
+
+    background:#1d4ed8;
+
+}
+
+/* ==========================
+   Animations
+========================== */
+
+@keyframes fadeUp{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(30px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+.card,
+.activity-card,
+.action-card,
+.profile-widget,
+.announcement{
+
+    animation:fadeUp .6s ease;
+
+}
+
+/* Toast Notification */
+
+.toast{
+
+position:fixed;
+
+top:20px;
+
+right:20px;
+
+background:#2563eb;
+
+color:#fff;
+
+padding:15px 25px;
+
+border-radius:10px;
+
+box-shadow:0 8px 20px rgba(0,0,0,.2);
+
+opacity:0;
+
+transform:translateY(-20px);
+
+transition:.3s;
+
+z-index:9999;
+
+}
+
+.toast.show{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+/* Dark Mode */
+
+body.dark{
+
+background:#0f172a;
+
+color:#fff;
+
+}
+
+body.dark .main{
+
+background:#111827;
+
+}
+
+body.dark .card,
+
+body.dark .activity-card,
+
+body.dark .profile-widget{
+
+background:#1e293b;
+
+color:#fff;
+
+}
+
+body.dark .card h3,
+
+body.dark .activity-card p{
+
+color:#cbd5e1;
+
+}
+
+/* =====================================
+   NOTES PAGE
+===================================== */
+
+.search-box{
+
+margin:25px 0;
+
+}
+
+.search-box input{
+
+width:100%;
+
+padding:14px;
+
+border:1px solid #d1d5db;
+
+border-radius:10px;
+
+font-size:16px;
+
+}
+
+.note-form{
+
+background:#fff;
+
+padding:25px;
+
+border-radius:15px;
+
+box-shadow:0 8px 20px rgba(0,0,0,.08);
+
+margin-bottom:30px;
+
+}
+
+.note-form input,
+.note-form select,
+.note-form textarea{
+
+width:100%;
+
+padding:14px;
+
+margin:10px 0;
+
+border:1px solid #d1d5db;
+
+border-radius:10px;
+
+font-size:16px;
+
+}
+
+.note-form textarea{
+
+height:120px;
+
+resize:none;
+
+}
+
+.note-form button{
+
+background:#2563eb;
+
+color:#fff;
+
+border:none;
+
+padding:14px 24px;
+
+border-radius:10px;
+
+cursor:pointer;
+
+}
+
+.notes-grid{
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+
+gap:20px;
+
+}
+
+.note-card{
+
+background:#fff;
+
+padding:20px;
+
+border-radius:15px;
+
+box-shadow:0 8px 20px rgba(0,0,0,.08);
+
+transition:.3s;
+
+}
+
+.note-card:hover{
+
+transform:translateY(-5px);
+
+}
+
+.note-top{
+
+display:flex;
+
+justify-content:space-between;
+
+align-items:center;
+
+margin-bottom:15px;
+
+}
+
+.note-top span{
+
+background:#2563eb;
+
+color:#fff;
+
+padding:5px 10px;
+
+border-radius:20px;
+
+font-size:12px;
+
+}
+
+.file-upload{
+
+margin-top:15px;
+
+display:flex;
+
+flex-direction:column;
+
+gap:10px;
+
+}
+
+.file-upload label{
+
+background:#2563eb;
+
+color:white;
+
+padding:10px 18px;
+
+border-radius:8px;
+
+cursor:pointer;
+
+width:220px;
+
+text-align:center;
+
+}
+
+.file-upload input{
+
+display:none;
+
+}
+
+#fileName{
+
+font-size:14px;
+
+color:#555;
+
+}
+
+.buttons{
+
+display:flex;
+
+gap:10px;
+
+flex-wrap:wrap;
+
+margin-top:15px;
+
+}
+
+.buttons button{
+
+border:none;
+
+padding:8px 12px;
+
+border-radius:8px;
+
+cursor:pointer;
+
+background:#e2e8f0;
+
+}
+
+.buttons button:hover{
+
+background:#2563eb;
+
+color:#fff;
+
+}
+
+.note-image{
+
+width:100%;
+
+height:220px;
+
+object-fit:cover;
+
+border-radius:10px;
+
+margin:15px 0;
+
+}
+
+.pdf-box{
+
+background:#fff3f3;
+
+padding:15px;
+
+border-radius:10px;
+
+text-align:center;
+
+margin:15px 0;
+
+}
+
+.pdf-box i{
+
+font-size:55px;
+
+color:#e53935;
+
+}
+
+.pdf-btn{
+
+display:inline-block;
+
+margin-top:10px;
+
+padding:10px 18px;
+
+background:#e53935;
+
+color:white;
+
+text-decoration:none;
+
+border-radius:8px;
+
+}
+
+.file-box{
+
+background:#eef6ff;
+
+padding:15px;
+
+border-radius:10px;
+
+text-align:center;
+
+margin:15px 0;
+
+}
+
+.download-btn{
+
+display:inline-block;
+
+margin-top:10px;
+
+padding:10px 18px;
+
+background:#2563eb;
+
+color:white;
+
+border-radius:8px;
+
+text-decoration:none;
+
+}
+
+.empty-notes{
+
+text-align:center;
+
+padding:60px;
+
+color:#888;
+
+}
+
+
+/* ==========================
+      LOST & FOUND
+========================== */
+
+.lost-card{
+
+background:#fff;
+
+padding:20px;
+
+border-radius:15px;
+
+box-shadow:0 8px 20px rgba(0,0,0,.08);
+
+transition:.3s;
+
+}
+
+.lost-card:hover{
+
+transform:translateY(-5px);
+
+}
+
+.lost-header{
+
+display:flex;
+
+justify-content:space-between;
+
+align-items:center;
+
+margin-bottom:15px;
+
+}
+
+.lost{
+
+background:#ef4444;
+
+color:#fff;
+
+padding:5px 12px;
+
+border-radius:20px;
+
+font-size:12px;
+
+}
+
+.found{
+
+background:#10b981;
+
+color:#fff;
+
+padding:5px 12px;
+
+border-radius:20px;
+
+font-size:12px;
+
+}
+
+.lost-card p{
+
+margin:10px 0;
+
+color:#475569;
+
+}
+
+.lost-buttons{
+
+display:flex;
+
+gap:10px;
+
+flex-wrap:wrap;
+
+margin-top:15px;
+
+}
+
+.lost-buttons button{
+
+padding:10px 14px;
+
+border:none;
+
+border-radius:8px;
+
+cursor:pointer;
+
+background:#e2e8f0;
+
+}
+
+.lost-buttons button:hover{
+
+background:#2563eb;
+
+color:#fff;
+
+}
+
+/* ==========================
+      PROFILE PAGE
+========================== */
+
+.profile-container{
+
+display:grid;
+
+grid-template-columns:2fr 1fr;
+
+gap:30px;
+
+margin-top:30px;
+
+}
+
+.profile-card{
+
+background:#fff;
+
+padding:30px;
+
+border-radius:18px;
+
+box-shadow:0 8px 20px rgba(0,0,0,.08);
+
+}
+
+.profile-image{
+
+text-align:center;
+
+margin-bottom:20px;
+
+}
+
+.profile-image img{
+
+width:130px;
+
+height:130px;
+
+border-radius:50%;
+
+border:5px solid #2563eb;
+
+object-fit:cover;
+
+margin-bottom:15px;
+
+}
+
+.profile-card input,
+.profile-card textarea{
+
+width:100%;
+
+padding:14px;
+
+margin:10px 0;
+
+border:1px solid #d1d5db;
+
+border-radius:10px;
+
+}
+
+.profile-card textarea{
+
+height:120px;
+
+resize:none;
+
+}
+
+.profile-card button{
+
+width:100%;
+
+padding:15px;
+
+background:#2563eb;
+
+color:#fff;
+
+border:none;
+
+border-radius:10px;
+
+cursor:pointer;
+
+margin-top:10px;
+
+}
+
+.profile-info{
+
+background:#fff;
+
+padding:25px;
+
+border-radius:18px;
+
+box-shadow:0 8px 20px rgba(0,0,0,.08);
+
+height:fit-content;
+
+}
+
+.progress-bar{
+
+height:14px;
+
+background:#e5e7eb;
+
+border-radius:50px;
+
+overflow:hidden;
+
+margin:20px 0;
+
+}
+
+.progress-fill{
+
+width:0;
+
+height:100%;
+
+background:#10b981;
+
+transition:.5s;
+
+}
+
+#progressText{
+
+text-align:center;
+
+font-weight:600;
+
+}
+
+/* ==========================
+      ADMIN
+========================== */
+
+.admin-actions{
+
+display:flex;
+
+gap:15px;
+
+margin:20px 0;
+
+}
+
+.admin-actions button{
+
+padding:12px 20px;
+
+border:none;
+
+background:#2563eb;
+
+color:#fff;
+
+border-radius:10px;
+
+cursor:pointer;
+
+}
+
+.admin-actions button:hover{
+
+background:#1d4ed8;
+
+}
+
+.table-container{
+
+overflow-x:auto;
+
+margin-top:20px;
+
+background:#fff;
+
+border-radius:15px;
+
+box-shadow:0 8px 20px rgba(0,0,0,.08);
+
+}
+
+table{
+
+width:100%;
+
+border-collapse:collapse;
+
+}
+
+th{
+
+background:#2563eb;
+
+color:#fff;
+
+padding:15px;
+
+}
+
+td{
+
+padding:15px;
+
+border-bottom:1px solid #e5e7eb;
+
+}
+
+tr:hover{
+
+background:#f8fafc;
+
+}
+
+.toast{
+
+position:fixed;
+
+top:20px;
+
+right:20px;
+
+background:#2563eb;
+
+color:#fff;
+
+padding:15px 25px;
+
+border-radius:10px;
+
+opacity:0;
+
+transition:.4s;
+
+z-index:9999;
+
+}
+
+.toast.show{
+
+opacity:1;
+
+}
+
+.countdown{
+
+margin-top:10px;
+
+font-weight:bold;
+
+color:#059669;
+
+}
+
+.empty{
+
+background:#fff;
+
+padding:40px;
+
+border-radius:15px;
+
+text-align:center;
+
+font-size:22px;
+
+color:#64748b;
+
+}
+
+.buttons{
+
+display:flex;
+
+gap:10px;
+
+margin-top:15px;
+
+flex-wrap:wrap;
+
+}
+
+.buttons button{
+
+padding:8px 14px;
+
+border:none;
+
+border-radius:8px;
+
+cursor:pointer;
+
+background:#2563eb;
+
+color:#fff;
+
+}
+
+.buttons button:hover{
+
+background:#1d4ed8;
+
+}

@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width,initial-scale=1.0">
+
+<title>Notes | Campus Connect</title>
+
+<link rel="stylesheet"
+href="css/dashboard.css">
+<link rel="stylesheet" href="css/responsive.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<!-- Sidebar -->
+
+<aside class="sidebar">
+
+<div class="logo">
+
+Campus Connect
+
+</div>
+
+<ul>
+
+<li>
+
+<a href="dashboard.html">
+
+<i class="fa-solid fa-house"></i>
+
+Dashboard
+
+</a>
+
+</li>
+
+<li class="active">
+
+<a href="notes.html">
+
+<i class="fa-solid fa-book"></i>
+
+Notes
+
+</a>
+
+</li>
+
+
+<li>
+
+<a href="lostfound.html">
+
+<i class="fa-solid fa-magnifying-glass"></i>
+
+Lost & Found
+
+</a>
+
+</li>
+
+<li>
+
+<a href="profile.html">
+
+<i class="fa-solid fa-user"></i>
+
+Profile
+
+</a>
+
+</li>
+
+</ul>
+
+</aside>
+
+<!-- Main -->
+
+<main class="main">
+
+<header>
+
+<h2>
+
+My Notes
+
+</h2>
+
+</header>
+
+<!-- Search -->
+
+<div class="search-box">
+
+<input
+type="text"
+id="search"
+
+placeholder="Search Notes...">
+
+</div>
+
+<!-- Form -->
+
+<div class="note-form">
+
+<input
+
+type="text"
+
+id="title"
+
+placeholder="Note Title">
+
+<select id="category">
+
+<option>HTML</option>
+
+<option>CSS</option>
+
+<option>JavaScript</option>
+
+<option>Python</option>
+
+<option>Java</option>
+
+<option>Database</option>
+
+<option>Other</option>
+
+</select>
+
+<textarea
+
+id="description"
+
+placeholder="Write your notes...">
+
+</textarea>
+
+<div class="file-upload">
+
+<label for="noteFile">
+
+📎 Attach Image / PDF
+
+</label>
+
+<input
+type="file"
+id="noteFile"
+accept=".jpg,.jpeg,.png,.pdf,.doc,.docx">
+
+<div id="fileName">
+
+No file selected
+
+</div>
+
+</div>
+
+<button id="saveBtn">
+
+Save Note
+
+</button>
+
+</div>
+
+<!-- Notes -->
+
+<div id="notesContainer"
+
+class="notes-grid">
+
+</div>
+
+</main>
+
+</div>
+
+<script src="js/notes.js"></script>
+
+</body>
+
+</html>

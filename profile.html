@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Student Profile | Campus Connect</title>
+
+<link rel="stylesheet" href="css/dashboard.css">
+<link rel="stylesheet" href="css/responsive.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<!-- Sidebar -->
+
+<aside class="sidebar">
+
+<div class="logo">Campus Connect</div>
+
+<ul>
+
+<li>
+<a href="dashboard.html">
+<i class="fa-solid fa-house"></i> Dashboard
+</a>
+</li>
+
+<li>
+<a href="notes.html">
+<i class="fa-solid fa-book"></i> Notes
+</a>
+</li>
+
+
+<li>
+<a href="lostfound.html">
+<i class="fa-solid fa-box-open"></i> Lost & Found
+</a>
+</li>
+
+<li class="active">
+<a href="profile.html">
+<i class="fa-solid fa-user"></i> Profile
+</a>
+</li>
+
+</ul>
+
+</aside>
+
+<!-- Main -->
+
+<main class="main">
+
+<header>
+
+<h2>My Profile</h2>
+
+</header>
+
+<div class="profile-container">
+
+<div class="profile-card">
+
+<div class="profile-image">
+
+<img
+id="previewImage"
+src="https://images.rawpixel.com/image_800/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDI1LTA2L3Jhd3BpeGVsb2ZmaWNlN19waG90b19vZl95b3VuZ19pbmRpYW5fYm95X2hvbGRpbmdfc3R1ZGVudF9iYWNrcF9mMTgzNzMwYy00ZDdmLTRlNzUtOGE1MC1iZmFkNTI5MjMyYjFfMS5qcGc.jpg"
+alt="Profile">
+
+<input
+type="file"
+id="profileImage"
+accept="image/*">
+
+</div>
+
+<input
+type="text"
+id="name"
+placeholder="Full Name">
+
+<input
+type="email"
+id="email"
+placeholder="Email">
+
+<input
+type="text"
+id="department"
+placeholder="Department">
+
+<input
+type="text"
+id="semester"
+placeholder="Semester">
+
+<input
+type="text"
+id="phone"
+placeholder="Phone Number">
+
+<textarea
+id="skills"
+placeholder="Skills"></textarea>
+
+<button id="saveProfile">
+
+Save Profile
+
+</button>
+
+</div>
+
+<div class="profile-info">
+
+<h3>Profile Completion</h3>
+
+<div class="progress-bar">
+
+<div
+id="progressFill"
+class="progress-fill">
+
+</div>
+
+</div>
+
+<p id="progressText">
+
+0% Completed
+
+</p>
+
+</div>
+
+</div>
+
+</main>
+
+</div>
+
+<script src="js/profile.js"></script>
+
+</body>
+
+</html>

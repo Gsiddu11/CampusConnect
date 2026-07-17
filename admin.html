@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Admin Dashboard</title>
+
+<link rel="stylesheet" href="css/dashboard.css">
+<link rel="stylesheet" href="css/responsive.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<!-- Sidebar -->
+
+<aside class="sidebar">
+
+<div class="logo">
+
+Campus Connect
+
+</div>
+
+<ul>
+
+<li>
+
+<a href="dashboard.html">
+
+<i class="fa-solid fa-house"></i>
+
+Dashboard
+
+</a>
+
+</li>
+
+<li>
+
+<a href="notes.html">
+
+<i class="fa-solid fa-book"></i>
+
+Notes
+
+</a>
+
+</li>
+
+
+<li>
+
+<a href="lostfound.html">
+
+<i class="fa-solid fa-box-open"></i>
+
+Lost & Found
+
+</a>
+
+</li>
+
+<li>
+
+<a href="profile.html">
+
+<i class="fa-solid fa-user"></i>
+
+Profile
+
+</a>
+
+</li>
+
+<li class="active">
+
+<a href="admin.html">
+
+<i class="fa-solid fa-user-shield"></i>
+
+Admin
+
+</a>
+
+</li>
+
+</ul>
+
+</aside>
+
+<!-- Main -->
+
+<main class="main">
+
+<header>
+
+<h2>
+
+Admin Dashboard
+
+</h2>
+
+</header>
+
+<!-- Statistics -->
+
+<div class="cards">
+
+<div class="card">
+
+<h3>Students</h3>
+
+<h1 id="studentTotal">
+
+0
+
+</h1>
+
+</div>
+
+<div class="card">
+
+<h3>Notes</h3>
+
+<h1 id="noteTotal">
+
+0
+
+</h1>
+
+</div>
+
+<div class="card">
+
+<h3>Events</h3>
+
+<h1 id="eventTotal">
+
+0
+
+</h1>
+
+</div>
+
+<div class="card">
+
+<h3>Lost Items</h3>
+
+<h1 id="itemTotal">
+
+0
+
+</h1>
+
+</div>
+
+</div>
+
+<!-- Search -->
+
+<div class="search-box">
+
+<input
+
+type="text"
+
+id="adminSearch"
+
+placeholder="Search Student">
+
+</div>
+
+<div class="admin-actions">
+
+<button onclick="exportCSV()">
+
+Export CSV
+
+</button>
+
+<button onclick="deleteStudent()">
+
+Delete Student
+
+</button>
+
+</div>
+
+<!-- Student Table -->
+
+<div class="table-container">
+
+<table>
+
+<thead>
+
+<tr>
+
+<th>Name</th>
+
+<th>Email</th>
+
+<th>Department</th>
+
+<th>Semester</th>
+
+<th>Phone</th>
+
+</tr>
+
+</thead>
+
+<tbody id="studentTable">
+
+</tbody>
+
+</table>
+
+</div>
+
+</main>
+
+</div>
+
+<script src="js/admin.js"></script>
+
+</body>
+
+</html>
